@@ -1,0 +1,9 @@
+{
+  "name": "meu-app",
+  "version": "1.0.0",
+  "description": "App de teste para pipeline",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
